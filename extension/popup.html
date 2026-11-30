@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --bg:#131418; --surface:#1A1C21; --border:#2E3239; --text:#EEE8DE; --muted:#A39E95; --accent:#E9B35F; --ink:#1B1409; --live:#7FB89A; }
+  body { margin:0; width:260px; background:var(--bg); color:var(--text); font:13px "Segoe UI Variable Text","Segoe UI",sans-serif; }
+  .wrap { padding:14px; }
+  .brand { display:flex; align-items:center; gap:10px; margin-bottom:12px; }
+  .brand img { width:28px; height:28px; }
+  .brand b { font:600 15px Bahnschrift,"Segoe UI",sans-serif; }
+  .status { display:flex; align-items:center; gap:8px; padding:9px 10px; background:var(--surface); border:1px solid var(--border); border-radius:6px; color:var(--muted); }
+  .dot { width:8px; height:8px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 3px rgba(233,179,95,.2); }
+  .dot.on { background:var(--live); box-shadow:0 0 0 3px rgba(127,184,154,.2); }
+  button { margin-top:10px; width:100%; padding:9px; border-radius:5px; border:1px solid #D49E4B; background:var(--accent); color:var(--ink); font-weight:600; cursor:pointer; }
+  button:hover { background:#F2C47E; }
+  button:disabled { opacity:.5; cursor:default; }
+  p { color:var(--muted); font-size:12px; margin:10px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><img src="icon.svg" alt=""><b>Readlit</b></div>
+  <div class="status"><span class="dot" id="dot"></span><span id="state">Checking…</span></div>
+  <button id="send">Read this page aloud</button>
+  <p id="note">Sends this chapter to the Readlit app.</p>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

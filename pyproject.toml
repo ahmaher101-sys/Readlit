@@ -1,0 +1,24 @@
+[project]
+name = "readlit"
+version = "0.1.0"
+description = "Transparent subtitle overlay for games and apps: live captions from a browser video, and read-aloud for webnovels."
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    # Only the core Qt modules (Core/Gui/Widgets). The full "PySide6" package
+    # adds WebEngine, 3D, PDF, etc. — about 450 MB Readlit never uses.
+    "PySide6-Essentials>=6.8",
+    "numpy>=1.26",
+    "websockets>=13",
+    "sounddevice>=0.5",
+]
+
+[project.optional-dependencies]
+# AI engines. Installed separately because the models are large downloads.
+ai = [
+    "sherpa-onnx>=1.12",   # Nemotron streaming speech-to-text
+    "kokoro-onnx>=0.4",    # Kokoro text-to-speech
+    "proc-tap>=0.4",       # per-process audio capture (Windows 10 20H1+)
+]
+
+[tool.uv]
+package = false

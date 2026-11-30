@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+/build/
+/dist/
+*.spec
+tools/build/dist/
+tools/build/build/
+tools/build/payload.zip
+tools/build/Launcher.gen.cs
+tools/build/readlit.ico
+
+# Local runtime data
+*.log
+out.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
